@@ -1,0 +1,1383 @@
+export const LAUNCH_DATE = new Date('2026-06-20T18:00:00');
+export const RESTAURANT_NAME = 'Boss Signature Dining';
+export const RESTAURANT_TAGLINE = 'Where Every Dish Tells a Story';
+export const RESTAURANT_LOCATION = 'Fine Dining Experience';
+
+// ─── PHASES ──────────────────────────────────────────────────────────────────
+
+export const phases = [
+  {
+    id: 'pre-launch',
+    name: 'Pre-Launch',
+    shortName: 'Pre-Launch',
+    period: 'June 15 – June 19, 2026',
+    daysLabel: '5 Days',
+    color: '#d4a843',
+    bgColor: 'rgba(212, 168, 67, 0.12)',
+    gradientFrom: '#d4a843',
+    gradientTo: '#f0c866',
+    iconName: 'Rocket',
+    tagline: 'Build Anticipation & Lay the Foundation',
+    description:
+      'The pre-launch window is your runway. In just 5 days, we ignite curiosity, build digital infrastructure, seed social media with teaser content, alert local press, and prepare every touchpoint to ensure a thunderous grand opening on June 20th.',
+    objectives: [
+      'Create and optimize all social media profiles',
+      'Set up and verify Google My Business listing',
+      'Distribute teaser content and build audience anticipation',
+      'Invite food bloggers and local influencers for preview',
+      'Distribute physical marketing materials in a 5km radius',
+      'Issue press release to local media outlets',
+      'Build email & WhatsApp subscriber lists',
+      'Finalise grand opening event logistics',
+    ],
+    keyTechniques: ['social-media', 'local-seo', 'physical-marketing', 'influencer-pr', 'event-marketing'],
+    kpis: [
+      { label: 'Social Followers Target', value: '1,000+' },
+      { label: 'Email Subscribers', value: '300+' },
+      { label: 'Press Mentions', value: '5+' },
+      { label: 'Influencer Invites Sent', value: '20+' },
+    ],
+    event: {
+      name: 'Soft Opening & Influencer Preview',
+      date: 'June 19, 2026',
+      venue: 'Boss Signature Dining — Main Dining Hall',
+      description:
+        'An exclusive, invitation-only soft opening for 30–50 influencers, food bloggers, and local press. Guests experience the full menu and ambiance 24 hours before the public launch.',
+      highlights: [
+        'Curated 5-course tasting menu',
+        'Meet the Executive Chef session',
+        'Exclusive photo-worthy plating stations',
+        'Live coverage by 3+ food bloggers',
+        'Personalised gift bags for attendees',
+      ],
+    },
+  },
+  {
+    id: 'launch',
+    name: 'Launch Phase',
+    shortName: 'Launch',
+    period: 'June 20 – August 20, 2026',
+    daysLabel: '60 Days',
+    color: '#e07b39',
+    bgColor: 'rgba(224, 123, 57, 0.12)',
+    gradientFrom: '#e07b39',
+    gradientTo: '#f5a065',
+    iconName: 'Sparkles',
+    tagline: 'Ignite the Market & Drive Footfall',
+    description:
+      'The 60-day launch phase is about momentum. Convert awareness into bookings, build your review foundation, run aggressive digital ads, execute weekly events, and make Boss Signature Dining the most talked-about dining destination in the city.',
+    objectives: [
+      'Drive 2,000+ covers in the first 60 days',
+      'Achieve 200+ Google reviews with 4.5+ star rating',
+      'Reach 50,000+ social media impressions per week',
+      'Launch loyalty programme and capture 500+ members',
+      'Secure at least 3 major media features',
+      'Run 4 themed dining events in the first 60 days',
+      'Establish weekly content calendar',
+      'Execute grand opening celebration on June 20',
+    ],
+    keyTechniques: ['social-media', 'digital-advertising', 'event-marketing', 'content-marketing', 'email-sms', 'loyalty-retention'],
+    kpis: [
+      { label: 'Monthly Covers', value: '1,000+' },
+      { label: 'Google Reviews', value: '200+' },
+      { label: 'Social Reach / Week', value: '50K+' },
+      { label: 'Loyalty Members', value: '500+' },
+    ],
+    event: {
+      name: 'Grand Opening Celebration',
+      date: 'June 20, 2026',
+      venue: 'Boss Signature Dining — Full Venue',
+      description:
+        'A spectacular grand opening evening open to the public and featuring live entertainment, signature cocktail reveals, and a chef\'s table experience. Attendance is by reservation with a limited walk-in section.',
+      highlights: [
+        'Red carpet entrance with professional photography',
+        'Live saxophonist and ambient DJ',
+        'Welcome beverage service (cost: $X per guest) — enhances opening experience',
+        'Chef\'s Table experience (8 exclusive seats)',
+        'Unveiling of signature dishes with tableside presentation',
+        'Social media photo wall & hashtag campaign',
+        'Live streaming on Instagram & Facebook',
+      ],
+    },
+  },
+  {
+    id: 'ongoing',
+    name: 'Ongoing Strategy',
+    shortName: 'Ongoing',
+    period: 'August 21, 2026 Onwards',
+    daysLabel: '∞ Evergreen',
+    color: '#4caf8a',
+    bgColor: 'rgba(76, 175, 138, 0.12)',
+    gradientFrom: '#4caf8a',
+    gradientTo: '#6dd5ab',
+    iconName: 'TrendingUp',
+    tagline: 'Sustain Growth & Dominate Locally',
+    description:
+      'The ongoing strategy transforms initial buzz into long-term brand equity. Systematic content creation, SEO dominance, community embedding, loyalty deepening, and data-driven optimisation ensure Boss Signature Dining remains the go-to premium dining destination for years to come.',
+    objectives: [
+      'Maintain top-3 local search ranking for key terms',
+      'Achieve 40%+ customer return rate within 6 months',
+      'Grow social following by 15% month-over-month',
+      'Drive 20%+ revenue from loyalty members',
+      'Host 1 major themed event per month',
+      'Achieve 500+ Google reviews by month 6',
+      'Launch corporate dining and private events programme',
+      'Establish seasonal menu marketing campaigns',
+    ],
+    keyTechniques: ['local-seo', 'loyalty-retention', 'community-partnerships', 'content-marketing', 'email-sms', 'digital-advertising'],
+    kpis: [
+      { label: 'Monthly Revenue Growth', value: '15%' },
+      { label: 'Customer Return Rate', value: '40%+' },
+      { label: 'Local SEO Rank', value: 'Top 3' },
+      { label: 'Loyalty Members', value: '2,000+' },
+    ],
+    event: null,
+  },
+];
+
+// ─── TECHNIQUES ───────────────────────────────────────────────────────────────
+
+export const techniques = [
+  // ── 1. SOCIAL MEDIA MARKETING ─────────────────────────────────────────────
+  {
+    id: 'social-media',
+    name: 'Social Media Marketing',
+    iconName: 'Share2',
+    color: '#e91e8c',
+    description: 'Dominate every relevant social platform with compelling visual content, consistent storytelling, and community engagement to build a loyal digital fanbase.',
+    phases: ['pre-launch', 'launch', 'ongoing'],
+    stats: [
+      { label: 'Platforms', value: '5' },
+      { label: 'Target Reach', value: '100K+' },
+      { label: 'Avg Engagement', value: '6–9%' },
+    ],
+    subTechniques: [
+      {
+        id: 'instagram',
+        name: 'Instagram Marketing',
+        description: 'Visual storytelling through high-quality food photography, Reels, Stories, and interactive polls to build a premium brand aesthetic.',
+        phases: ['pre-launch', 'launch', 'ongoing'],
+        badge: 'Highest Priority',
+        content: [
+          {
+            type: 'overview',
+            title: 'Why Instagram Is Your #1 Platform',
+            body: 'Food and dining is the most searched and shared category on Instagram. With 70%+ of users discovering restaurants via social media, Instagram is the single most powerful tool to build visual brand authority, drive reservations, and create word-of-mouth for Boss Signature Dining. A luxury aesthetic combined with consistent posting can generate thousands of organic impressions daily.',
+          },
+          {
+            type: 'checklist',
+            title: 'Profile Setup Checklist',
+            items: [
+              'Create an Instagram Business Account',
+              'Set username to @BossSignatureDining',
+              'Upload high-resolution logo as profile photo',
+              'Write a compelling bio: "Fine dining redefined. ✨ | Grand Opening June 20 🎉 | [Reservation link]"',
+              'Add website link (reservation page or Google Maps)',
+              'Enable Instagram Shopping for merchandise/gift cards',
+              'Create 5–7 highlight covers (Menu, Events, Reviews, Gallery, Reservations)',
+              'Connect to Facebook Business Page',
+            ],
+          },
+          {
+            type: 'strategy',
+            title: 'Content Mix Strategy (80/20 Rule)',
+            body: '80% value-driven content, 20% promotional. This keeps followers engaged without feeling sold to.',
+            points: [
+              'Reels (40%): 15–30 sec food reveal videos, chef plating, ambiance clips — highest organic reach',
+              'Feed Posts (30%): Stunning food photography, dish of the day, seasonal specials',
+              'Stories (20%): Daily behind-the-scenes, polls ("Which dish should we feature?"), countdown stickers',
+              'Carousels (10%): "Top 5 dishes to try", "Meet the Chef", event recaps',
+            ],
+          },
+          {
+            type: 'schedule',
+            title: 'Weekly Posting Schedule',
+            schedule: [
+              { day: 'Monday', time: '7:00 PM', content: 'Reel — "Monday Mood" dish reveal', platform: 'Reels' },
+              { day: 'Tuesday', time: '12:00 PM', content: 'Story — Lunchtime behind-the-scenes', platform: 'Stories' },
+              { day: 'Wednesday', time: '6:30 PM', content: 'Feed Post — Premium dish photography', platform: 'Feed' },
+              { day: 'Thursday', time: '5:00 PM', content: 'Story — Weekend reservation countdown + poll', platform: 'Stories' },
+              { day: 'Friday', time: '4:00 PM', content: 'Reel — "Weekend Vibes" ambiance + cocktails', platform: 'Reels' },
+              { day: 'Saturday', time: '8:00 PM', content: 'Carousel — Dish spotlight or event recap', platform: 'Feed' },
+              { day: 'Sunday', time: '2:00 PM', content: 'Story — Week wrap-up + sneak peek', platform: 'Stories' },
+            ],
+          },
+          {
+            type: 'tips',
+            title: 'Pro Growth Tips',
+            items: [
+              'Use 20–25 hashtags per post: mix popular (#FoodPhotography, #FineDining) with local (#[CityName]Eats, #[CityName]Restaurants)',
+              'Post Reels between 6–9 PM for maximum algorithm boost',
+              'Reply to every comment within 2 hours to boost engagement signals',
+              'Collaborate with local food photographers for professional content',
+              'Run "Tag a friend who loves fine dining" contests weekly',
+              'Use Instagram\'s "Add Yours" sticker to create viral story chains',
+              'Save all food content in a "Highlights" reel for new profile visitors',
+            ],
+          },
+          {
+            type: 'metrics',
+            title: 'Key Performance Indicators',
+            metrics: [
+              { label: 'Followers (Month 1)', value: '2,000+', trend: 'up' },
+              { label: 'Reel Views (Average)', value: '5,000+', trend: 'up' },
+              { label: 'Story Views', value: '500+/day', trend: 'up' },
+              { label: 'Engagement Rate', value: '6–8%', trend: 'up' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'facebook',
+        name: 'Facebook Marketing',
+        description: 'Community building, event promotion, targeted local advertising, and customer reviews through the world\'s largest social network.',
+        phases: ['pre-launch', 'launch', 'ongoing'],
+        badge: 'High Priority',
+        content: [
+          {
+            type: 'overview',
+            title: 'Facebook\'s Role in Your Strategy',
+            body: 'While Instagram drives visual discovery, Facebook is your community hub. It\'s where locals find events, read reviews, join groups, and make reservations. The Facebook Business Page also powers your Meta Ads for highly targeted local campaigns. For a fine dining restaurant, Facebook is essential for reaching the 28–55 age demographic — your primary paying customers.',
+          },
+          {
+            type: 'checklist',
+            title: 'Business Page Setup',
+            items: [
+              'Create Facebook Business Page with complete information',
+              'Set category to "Restaurant" and add all contact details',
+              'Upload cover photo (wide, high-quality restaurant interior/exterior)',
+              'Configure primary CTA to drive reservation bookings (measurable conversion metric)',
+              'Fill in full menu on the Menu tab',
+              'Set up Facebook Reviews (set to "Recommendations" mode)',
+              'Create a Facebook Group: "Boss Signature Dining — Loyalty Lounge"',
+              'Connect Instagram account to the Business Page',
+              'Set up Facebook Pixel for ad retargeting',
+            ],
+          },
+          {
+            type: 'strategy',
+            title: 'Event-Driven Facebook Strategy',
+            body: 'Facebook events generate organic reach when attendees mark "Interested" or "Going". Each event creates a notification that spreads to friends.',
+            points: [
+              'Create a Facebook Event for Grand Opening (target: 500+ "Interested")',
+              'Post in local community Facebook groups to announce opening',
+              'Create weekly/monthly dining events to maintain consistent reach',
+              'Use Facebook Live for chef demos and special moments',
+              'Run Facebook-exclusive offers to grow page likes',
+            ],
+          },
+          {
+            type: 'tips',
+            title: 'Engagement Tips',
+            items: [
+              'Post at 7–9 PM when local audiences are most active',
+              'Share relatable food quotes and "Did you know?" posts for shares',
+              'Ask questions in every post to drive comments ("What\'s your go-to starter?")',
+              'Respond to all Recommendations/Reviews within 24 hours',
+              'Join and actively participate in 5+ local foodie Facebook groups',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'tiktok',
+        name: 'TikTok Marketing',
+        description: 'Short-form video content showing food preparation, chef skills, and restaurant atmosphere to reach a younger, highly engaged demographic.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Viral Potential',
+        content: [
+          {
+            type: 'overview',
+            title: 'TikTok Food Content Goes Viral',
+            body: 'TikTok\'s algorithm gives new accounts an equal chance to go viral. Food content — especially dramatic plating, "first bite" reactions, and behind-the-scenes kitchen footage — consistently achieves millions of views. A single viral TikTok can bring in hundreds of new customers.',
+          },
+          {
+            type: 'checklist',
+            title: 'TikTok Content Ideas',
+            items: [
+              '"The making of" — filming a signature dish from raw to plate',
+              'Chef reaction to customer reviews (reading 5-star reviews)',
+              '"A day in our kitchen" — fast-paced kitchen prep montage',
+              'Satisfying food sounds (sizzling, pouring, cracking)',
+              '"POV: You\'re dining at Boss Signature Dining" — immersive experience',
+              'Before & after plating transformation',
+              'Staff introduction videos — humanise the brand',
+              '"Things we do that other restaurants don\'t" — premium differentiators',
+            ],
+          },
+          {
+            type: 'tips',
+            title: 'TikTok Algorithm Tips',
+            items: [
+              'Post 1–2 videos daily for the first 30 days to establish account authority',
+              'Use trending sounds — food content + trending audio = viral formula',
+              'Captions should be hooks: "You\'ve NEVER seen a steak done like this..."',
+              'Reply to comments with video responses to extend reach',
+              'Duet or stitch with food influencer videos',
+              'Aim for first 2 seconds to stop the scroll — start with the best visual',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'whatsapp',
+        name: 'WhatsApp Business',
+        description: 'Direct customer communication, reservation management, promotional broadcasts, and community building through WhatsApp\'s business platform.',
+        phases: ['pre-launch', 'launch', 'ongoing'],
+        badge: 'High Conversion',
+        content: [
+          {
+            type: 'overview',
+            title: 'WhatsApp — Your Direct Line to Customers',
+            body: 'WhatsApp Business has a 98% message open rate — far higher than email. It\'s the most personal and immediate marketing channel available. Use it for reservation confirmations, broadcast promotions, table reminders, and building a VIP subscriber list.',
+          },
+          {
+            type: 'checklist',
+            title: 'WhatsApp Business Setup',
+            items: [
+              'Download and set up WhatsApp Business app',
+              'Set up business profile with hours, address, and catalogue',
+              'Create Quick Replies for common questions (reservations, menu, hours)',
+              'Set up automated greeting message',
+              'Set up away message for after-hours',
+              'Create a WhatsApp Channel for broadcast announcements',
+              'Build contact list from walk-ins and reservations',
+              'Create "Boss VIP Dining" broadcast list for loyal customers',
+            ],
+          },
+          {
+            type: 'strategy',
+            title: 'Broadcast Campaign Strategy',
+            body: 'Weekly WhatsApp broadcasts to your subscriber list keep the restaurant top-of-mind and drive repeat visits.',
+            points: [
+              'Monday: Weekly specials announcement with photo',
+              'Thursday: Weekend reservation reminder with offer',
+              'Event days: Day-of reminder with excitement content',
+              'Monthly: VIP exclusive offers and early access',
+              'Birthday messages: Personalised offers for member birthdays',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 2. LOCAL SEO ───────────────────────────────────────────────────────────
+  {
+    id: 'local-seo',
+    name: 'Local SEO',
+    iconName: 'MapPin',
+    color: '#4285f4',
+    description: 'Dominate local search results so that every person in your area searching for "fine dining near me" finds Boss Signature Dining first.',
+    phases: ['pre-launch', 'launch', 'ongoing'],
+    stats: [
+      { label: 'Search Intent', value: '78% Local' },
+      { label: 'GMB Views', value: '5K+/mo' },
+      { label: 'Target Rank', value: 'Top 3' },
+    ],
+    subTechniques: [
+      {
+        id: 'google-my-business',
+        name: 'Google My Business (GMB)',
+        description: 'Fully optimise your GMB listing to appear in Google\'s Local Pack, Maps, and Knowledge Panel for all relevant searches.',
+        phases: ['pre-launch', 'launch', 'ongoing'],
+        badge: 'Critical — Setup First',
+        content: [
+          {
+            type: 'overview',
+            title: 'Why GMB Is Your Most Important SEO Asset',
+            body: 'Google My Business controls what appears when someone searches "restaurants near me" or "fine dining [city]". The 3 results in the Local Pack (the map with three listings) capture 44% of all local search clicks. A fully optimised GMB profile with photos, reviews, and regular posts puts Boss Signature Dining ahead of established competitors.',
+          },
+          {
+            type: 'checklist',
+            title: 'GMB Complete Optimisation Checklist',
+            items: [
+              'Claim and verify your GMB listing (postcard or phone verification)',
+              'Set primary category: "Fine Dining Restaurant" + secondary categories',
+              'Add full address, phone number, website URL',
+              'Set accurate opening hours including special holiday hours',
+              'Upload 20+ high-quality photos (interior, exterior, food, staff)',
+              'Write a keyword-rich business description (750 characters)',
+              'Add complete menu with prices and photos',
+              'Enable booking/reservation link (Google Reserve or direct URL)',
+              'Activate messaging feature for customer inquiries',
+              'Add all relevant attributes (WiFi, Parking, Valet, Dress Code, etc.)',
+            ],
+          },
+          {
+            type: 'strategy',
+            title: 'Review Generation Strategy',
+            body: 'Google reviews are the single biggest ranking factor for local SEO. A systematic approach to review generation creates a compounding advantage.',
+            points: [
+              'QR code on every table linking directly to Google Review page',
+              'Train staff to verbally request reviews at end of every meal',
+              'Include review link in every email receipt and booking confirmation',
+              'WhatsApp follow-up 24 hours after dining experience',
+              'Reply to every review — positive and negative — within 24 hours',
+              'Target: 50 reviews in first month, 200 by end of launch phase',
+            ],
+          },
+          {
+            type: 'schedule',
+            title: 'GMB Post Calendar',
+            schedule: [
+              { day: 'Monday', time: '9:00 AM', content: 'Weekly special or new dish post with photo' },
+              { day: 'Wednesday', time: '11:00 AM', content: 'Event announcement or promotion post' },
+              { day: 'Friday', time: '10:00 AM', content: 'Weekend dining post with ambiance photo' },
+              { day: 'Monthly', time: 'Any', content: 'Update photos, menu changes, seasonal offers' },
+            ],
+          },
+          {
+            type: 'tips',
+            title: 'Advanced GMB Tips',
+            items: [
+              'Post at minimum 3x per week — GMB posts boost ranking signals',
+              'Upload new photos weekly — listings with more photos get 35% more clicks',
+              'Use keywords naturally in your GMB description and posts',
+              'Answer every Q&A in the Q&A section (add your own FAQs proactively)',
+              'Monitor GMB Insights weekly to track search queries and actions',
+              'Create a "special hours" entry for events and public holidays',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'local-keywords',
+        name: 'Local Keyword Optimisation',
+        description: 'Target the exact search terms your ideal customers use to find fine dining in your area.',
+        phases: ['pre-launch', 'launch', 'ongoing'],
+        badge: 'Foundation SEO',
+        content: [
+          {
+            type: 'overview',
+            title: 'The Keywords That Drive Restaurant Bookings',
+            body: 'Keyword research for restaurants focuses on intent: "where to eat tonight", "best fine dining [city]", "restaurant for anniversary near me". These high-intent searches from people ready to book are what you want to capture.',
+          },
+          {
+            type: 'checklist',
+            title: 'Target Keyword List',
+            items: [
+              '"Fine dining [city name]"',
+              '"Best restaurant [city name]"',
+              '"Signature dining near me"',
+              '"Luxury restaurant [city]"',
+              '"Restaurant for special occasions [city]"',
+              '"Best new restaurant [city] 2026"',
+              '"Private dining [city]"',
+              '"Boss Signature Dining" (branded)',
+              '"Best steak/seafood/[signature dish] [city]"',
+              '"Anniversary dinner [city]"',
+            ],
+          },
+          {
+            type: 'strategy',
+            title: 'On-Page SEO Strategy',
+            body: 'Embed keywords naturally across your website, GMB, and social profiles.',
+            points: [
+              'Website title tags: "Boss Signature Dining | Fine Dining in [City]"',
+              'Meta descriptions include city + dining type + unique value',
+              'Create dedicated landing pages: /menus, /private-dining, /events',
+              'Alt text for all food images includes dish name + city',
+              'Blog content targeting long-tail: "Best places for anniversary dinner in [city]"',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'local-citations',
+        name: 'Local Citations & Directories',
+        description: 'Build consistent NAP (Name, Address, Phone) listings across all major restaurant and local directories to strengthen local SEO.',
+        phases: ['pre-launch', 'ongoing'],
+        badge: 'Trust Builder',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Directory Listing Checklist',
+            items: [
+              'Google My Business (primary)',
+              'Yelp — create and fully optimise profile',
+              'TripAdvisor — add restaurant, upload photos, enable reviews',
+              'Zomato / OpenTable — list with full menu and reservation link',
+              'Apple Maps — claim listing for iPhone users',
+              'Bing Places — claim for Microsoft search traffic',
+              'Facebook Business Directory',
+              'Yellow Pages (online)',
+              'Local city/tourism websites',
+              'Industry-specific food & dining directories',
+            ],
+          },
+          {
+            type: 'callout',
+            variant: 'warning',
+            title: 'NAP Consistency is Critical',
+            body: 'Your Name, Address, and Phone number must be IDENTICAL across every listing. Even minor differences (e.g., "Street" vs "St") confuse Google\'s algorithm and reduce your local ranking. Use a citation management tool or manually audit all listings monthly.',
+          },
+        ],
+      },
+      {
+        id: 'schema-markup',
+        name: 'Schema Markup & Technical SEO',
+        description: 'Implement structured data markup to help search engines understand your restaurant and display rich results.',
+        phases: ['pre-launch', 'ongoing'],
+        badge: 'Technical',
+        content: [
+          {
+            type: 'overview',
+            title: 'Schema Markup Explained',
+            body: 'Schema markup is code added to your website that tells Google exactly what your business is, where it is, what your menu is, and when you\'re open. This can result in "rich snippets" in search results — showing star ratings, price range, and hours directly in the search result — dramatically increasing click-through rate.',
+          },
+          {
+            type: 'checklist',
+            title: 'Schema Types to Implement',
+            items: [
+              'Restaurant schema (name, address, hours, cuisine type, price range)',
+              'Menu schema (dish names, descriptions, prices)',
+              'Event schema for every dining event',
+              'Review/Rating schema',
+              'LocalBusiness schema',
+              'BreadcrumbList schema for navigation',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 3. PHYSICAL & TRADITIONAL MARKETING ───────────────────────────────────
+  {
+    id: 'physical-marketing',
+    name: 'Physical & Traditional Marketing',
+    iconName: 'FileText',
+    color: '#9c27b0',
+    description: 'Tangible, real-world marketing materials and placements that build local awareness and reinforce the brand\'s premium positioning.',
+    phases: ['pre-launch', 'launch', 'ongoing'],
+    stats: [
+      { label: 'Distribution Radius', value: '5km' },
+      { label: 'Material Types', value: '8+' },
+      { label: 'Estimated Reach', value: '20K locals' },
+    ],
+    subTechniques: [
+      {
+        id: 'flyers-brochures',
+        name: 'Flyers & Brochures',
+        description: 'Premium-quality printed materials that communicate the restaurant\'s brand, menu highlights, and grand opening details.',
+        phases: ['pre-launch', 'launch'],
+        badge: 'Immediate Impact',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Flyer Distribution Strategy',
+            body: 'Strategic placement in high foot-traffic areas and partnerships with local businesses amplifies reach.',
+            points: [
+              'Design: Luxury matte finish with gold foil — matches restaurant brand',
+              'Distribute in a 2km radius around the restaurant',
+              'Target: offices, gyms, luxury apartments, hotels, salons, spas',
+              'A5 flyers for hand distribution; A4 posters for notice boards',
+              'Include QR code linking to reservation page or Instagram',
+              'Grand Opening flyers: include date, special offer, and Instagram handle',
+            ],
+          },
+          {
+            type: 'checklist',
+            title: 'Flyer Design Essentials',
+            items: [
+              'Professional food photography as the hero image',
+              'Restaurant name and tagline prominently displayed',
+              'Grand Opening date: June 20, 2026',
+              'Key offer: "Promotional offer strategy: Time-limited welcome incentive (opening week complimentary cocktail) to drive trial and first-visit conversion"',
+              'Instagram handle: @BossSignatureDining',
+              'Reservation contact: phone + website',
+              'QR code to reservation or Google Maps',
+              'Dietary options prominently displayed (Halal/Vegetarian/etc.)',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'banners-signage',
+        name: 'Banners & Outdoor Signage',
+        description: 'Large-format outdoor advertising to create presence and direct foot traffic to the restaurant.',
+        phases: ['pre-launch', 'launch'],
+        badge: 'Brand Visibility',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Signage Checklist',
+            items: [
+              'Large "Grand Opening – June 20" banner on restaurant exterior',
+              'A-frame pavement signs at nearby intersections (with permission)',
+              'Window vinyl graphics showcasing food photography',
+              'Table tent cards for nearby coffee shops and businesses (partnership)',
+              'Billboard placement on main road (if budget allows)',
+              'Directional signage from main road to restaurant if not on main street',
+            ],
+          },
+          {
+            type: 'tips',
+            title: 'Design Tips',
+            items: [
+              'Use consistent brand colours (black/gold/deep burgundy)',
+              'One clear message per banner — don\'t overcrowd',
+              'Minimum font size 72pt for road-facing banners',
+              'QR code on every outdoor piece for smartphone users',
+              'Illuminate key signage for evening visibility',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'business-cards',
+        name: 'Business Cards & Menu Cards',
+        description: 'Premium business cards for staff and management, plus beautifully designed menus that reinforce the luxury dining experience.',
+        phases: ['pre-launch', 'launch', 'ongoing'],
+        badge: 'Brand Touch',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Print Materials Checklist',
+            items: [
+              'Premium business cards for owner and management (thick matte/foil finish)',
+              'Physical menus: leather-bound or high-end printed menus',
+              'Digital QR code menus as backup option',
+              'Loyalty card design — physical stamp or digital QR',
+              'Gift vouchers — beautifully designed for premium gifting',
+              'Branded packaging for takeaway (if applicable)',
+              'Custom serviettes and coasters with logo',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'local-media',
+        name: 'Local Newspaper & Magazine Ads',
+        description: 'Targeted print advertising in local lifestyle publications to reach the premium dining demographic.',
+        phases: ['pre-launch', 'launch'],
+        badge: 'Reach 50+ Audience',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Print Media Strategy',
+            body: 'Identify 2–3 local publications read by your target demographic (professionals, 30–55 years, mid-to-high income) and place strategic ads.',
+            points: [
+              'Half-page ad in local lifestyle magazine for grand opening',
+              'Restaurant review editorial in local food/lifestyle publication',
+              'Quarter-page ads in weekend editions of local newspaper',
+              'Feature in "New Restaurant Openings" columns (often free editorial)',
+              'Advertise in local hotel guest magazines/directories',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 4. EVENT MARKETING ────────────────────────────────────────────────────
+  {
+    id: 'event-marketing',
+    name: 'Event Marketing',
+    iconName: 'Calendar',
+    color: '#ff6b35',
+    description: 'Create memorable dining experiences through events that generate buzz, social sharing, media coverage, and repeat bookings.',
+    phases: ['pre-launch', 'launch', 'ongoing'],
+    stats: [
+      { label: 'Events / Month', value: '4+' },
+      { label: 'Grand Opening', value: 'June 20' },
+      { label: 'Event Capacity', value: '50–120' },
+    ],
+    subTechniques: [
+      {
+        id: 'grand-opening',
+        name: 'Grand Opening Event',
+        description: 'The single most important marketing event — a spectacular grand opening that creates memories, social content, and media coverage.',
+        phases: ['launch'],
+        badge: 'June 20 — Flagship',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Grand Opening Event Plan',
+            body: 'The grand opening is not just a party — it\'s a marketing campaign condensed into one night. Every detail is a content opportunity.',
+            points: [
+              'Date & Time: June 20, 2026 at 6:00 PM',
+              'Dress code: Smart Casual / Cocktail Attire',
+              'Capacity: 120 guests (50 invited + 70 reservations)',
+              'Entertainment: Live saxophonist, ambient DJ, chef\'s table demonstration',
+              'Social Wall: Custom photo wall with hashtag #BossSignatureDining',
+              'Media: Invite 3 food journalists, 10 local influencers, local TV segment',
+              'Live Stream: Instagram and Facebook Live of the evening',
+              'Gift Bags: Custom branded gift bags for first 50 guests',
+            ],
+          },
+          {
+            type: 'checklist',
+            title: 'Grand Opening Checklist',
+            items: [
+              'Hire professional event photographer and videographer',
+              'Design and print event invitation cards',
+              'Create Facebook event page (target 500+ "Interested")',
+              'Send invitations to 50 VIP guests 2 weeks prior',
+              'Confirm influencer attendance 1 week prior',
+              'Set up social media contest: "Win a table at our grand opening"',
+              'Brief all staff on event protocol and photo opportunities',
+              'Prepare signature cocktail to unveil on opening night',
+              'Set up iPad/QR for email capture at entrance',
+              'Hire a PR coordinator for event night media management',
+            ],
+          },
+          {
+            type: 'callout',
+            variant: 'gold',
+            title: 'Opening Night Exclusive Offer',
+            body: 'Every guest who dines on June 20 receives: complimentary welcome cocktail, 20% off their second visit, and automatic enrollment in the Boss Loyalty Programme. This turns one-time visitors into returning customers.',
+          },
+        ],
+      },
+      {
+        id: 'themed-events',
+        name: 'Weekly & Themed Dining Events',
+        description: 'Regular events that give customers a reason to return and non-followers a reason to discover the restaurant.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Ongoing Revenue',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Monthly Event Calendar',
+            items: [
+              'Wine & Dine Wednesday: Curated wine pairing menu (every Wednesday)',
+              'Jazz & Dine Saturday: Live jazz artist with set menu',
+              '"Chef\'s Table" Monthly: 8-seat exclusive chef\'s counter dinner',
+              'Seasonal Menu Launch: Quarterly menu change with tasting event',
+              'Valentine\'s Day Special: Set menu dinner for couples',
+              'Mother\'s Day Brunch: Celebratory brunch with flowers and extras',
+              'Corporate Networking Dinners: Monthly business dining events',
+              'Cultural Cuisine Nights: Monthly exploration of global cuisines',
+            ],
+          },
+          {
+            type: 'strategy',
+            title: 'Event Marketing Framework',
+            body: 'Each event follows a 3-week promotional cycle to maximise bookings.',
+            points: [
+              'Week 1 (3 weeks before): Announce event on all platforms + create Facebook event',
+              'Week 2 (2 weeks before): Share behind-the-scenes prep + open reservations',
+              'Week 3 (1 week before): Countdown posts + "only X seats remaining" urgency',
+              'Event day: Live posts + stories throughout the evening',
+              'Post-event: Share highlights, tag attendees, encourage reviews',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'private-events',
+        name: 'Private Dining & Corporate Events',
+        description: 'Premium private dining offerings for birthdays, anniversaries, corporate entertaining, and exclusive parties.',
+        phases: ['launch', 'ongoing'],
+        badge: 'High-Value Revenue',
+        content: [
+          {
+            type: 'overview',
+            title: 'Private Dining as a Revenue Stream',
+            body: 'Private dining events typically generate 2–3x the revenue of regular covers. A dedicated private dining programme with a custom menu offering, personalised service, and exclusive use of a room can become a significant revenue stream — especially for corporate bookings.',
+          },
+          {
+            type: 'checklist',
+            title: 'Private Dining Programme Setup',
+            items: [
+              'Designate a private dining room or semi-private area',
+              'Create a private dining brochure/PDF with capacities and pricing',
+              'Build a dedicated /private-dining page on the website',
+              'Create a corporate dining enquiry form',
+              'Partner with nearby hotels to be their recommended private dining partner',
+              'Offer personalised menus, custom cakes, and decoration options',
+              'Package: "The Boss Experience" — premium private dining package',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 5. INFLUENCER & PR MARKETING ──────────────────────────────────────────
+  {
+    id: 'influencer-pr',
+    name: 'Influencer & PR Marketing',
+    iconName: 'Users',
+    color: '#ff4081',
+    description: 'Leverage food influencers, bloggers, and media to create authentic third-party endorsements that reach tens of thousands of potential customers.',
+    phases: ['pre-launch', 'launch', 'ongoing'],
+    stats: [
+      { label: 'Target Influencers', value: '25+' },
+      { label: 'Combined Reach', value: '500K+' },
+      { label: 'Media Outlets', value: '8+' },
+    ],
+    subTechniques: [
+      {
+        id: 'food-bloggers',
+        name: 'Food Bloggers & Creators',
+        description: 'Partner with local and national food bloggers for reviews, features, and social content creation.',
+        phases: ['pre-launch', 'launch', 'ongoing'],
+        badge: 'Trust Signals',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Influencer Tier Strategy',
+            body: 'Target three tiers of influencers for maximum coverage and authenticity.',
+            points: [
+              'Nano (1K–10K followers): 10 local food bloggers — highest engagement, most authentic, often free',
+              'Micro (10K–50K followers): 8 city-based food influencers — moderate cost, strong local reach',
+              'Mid (50K–200K followers): 3 regional food influencers — broader reach, requires gifted dining',
+              'Macro (200K+ followers): 1–2 national food creators — major impact, requires full hosting + fee',
+            ],
+          },
+          {
+            type: 'checklist',
+            title: 'Influencer Outreach Process',
+            items: [
+              'Research and list 30 local food influencers across Instagram and TikTok',
+              'Vet accounts: check engagement rate, audience location, content quality',
+              'Draft personalised DM/email invitations for soft opening preview (June 19)',
+              'Offer complimentary dining experience in exchange for honest coverage',
+              'Provide a "content brief" with key messaging and hashtags',
+              'Create an exclusive influencer seating area with optimal lighting',
+              'Follow up within 48 hours of their visit to ensure content is posted',
+              'Reshare all influencer content with credit on your channels',
+            ],
+          },
+          {
+            type: 'tips',
+            title: 'Maximising Influencer Content',
+            items: [
+              'Prepare "hero dishes" designed for maximum visual impact (colour, height, presentation)',
+              'Ensure lighting in every area of the restaurant is photography-friendly',
+              'Create a custom hashtag: #BossSignatureDining and #BossDining',
+              'Ask influencers to tag the location for searchable Instagram posts',
+              'Request both Story and Feed content in your arrangement',
+              'Save all influencer content to your Highlights for social proof',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'press-releases',
+        name: 'Press Releases & Media Coverage',
+        description: 'Generate media coverage through strategically timed press releases and journalist invitations.',
+        phases: ['pre-launch', 'launch'],
+        badge: 'Credibility',
+        content: [
+          {
+            type: 'checklist',
+            title: 'PR Checklist',
+            items: [
+              'Write and distribute a "Grand Opening" press release 2 weeks before launch',
+              'Build a media contact list: local food journalists, lifestyle editors, radio hosts',
+              'Send personalised invitations (not mass emails) to each journalist',
+              'Prepare a Press Kit: restaurant background, chef bio, menu PDF, high-res photos',
+              'Offer an exclusive "press preview" dinner 3 days before opening',
+              'Follow up with every journalist 5 days after the press release',
+              'Monitor for coverage and engage with/share any published articles',
+            ],
+          },
+          {
+            type: 'strategy',
+            title: 'Story Angles for Media',
+            body: 'Give journalists a compelling story angle — not just "new restaurant opens".',
+            points: [
+              '"[Owner\'s name]\'s vision to bring signature fine dining to [city]" — owner story',
+              '"The dish that took 3 years to perfect" — signature dish story',
+              '"Local chef returns home to open dream restaurant" — personal journey',
+              '"The fine dining revolution happening in [city\'s neighbourhood]" — broader trend story',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 6. DIGITAL ADVERTISING ────────────────────────────────────────────────
+  {
+    id: 'digital-advertising',
+    name: 'Digital Advertising',
+    iconName: 'Target',
+    color: '#00bcd4',
+    description: 'Paid digital campaigns on Google, Meta (Facebook/Instagram), and other platforms to drive targeted traffic, reservations, and brand awareness.',
+    phases: ['launch', 'ongoing'],
+    stats: [
+      { label: 'Platforms', value: '3' },
+      { label: 'Target ROAS', value: '4:1' },
+      { label: 'Audience Radius', value: '10km' },
+    ],
+    subTechniques: [
+      {
+        id: 'google-ads',
+        name: 'Google Search Ads',
+        description: 'Appear at the top of Google results for high-intent searches like "fine dining near me" and "restaurant [city]".',
+        phases: ['launch', 'ongoing'],
+        badge: 'High Intent',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Google Ads Campaign Structure',
+            body: 'Target bottom-of-funnel, high-intent searches where customers are actively looking to book a restaurant.',
+            points: [
+              'Campaign 1: Branded ("Boss Signature Dining" keywords)',
+              'Campaign 2: Local dining ("fine dining [city]", "best restaurant [city]")',
+              'Campaign 3: Occasion-based ("anniversary dinner", "birthday restaurant")',
+              'Campaign 4: Competitor targeting (appear when they search similar restaurants)',
+              'Use call extensions, location extensions, and review extensions',
+              'Enable Smart Bidding: Target CPA for reservations',
+            ],
+          },
+          {
+            type: 'metrics',
+            title: 'Target Ad Metrics',
+            metrics: [
+              { label: 'Monthly Ad Budget', value: '₦50K–₦150K' },
+              { label: 'Target CPC', value: '₦50–₦200' },
+              { label: 'Target CTR', value: '5–8%' },
+              { label: 'Target Conversion Rate', value: '3–5%' },
+            ],
+          },
+        ],
+      },
+      {
+        id: 'meta-ads',
+        name: 'Meta (Facebook & Instagram) Ads',
+        description: 'Hyper-targeted ads to local audiences based on demographics, interests, and behaviours.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Visual Impact',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Meta Ads Strategy',
+            body: 'Use Meta\'s powerful targeting to reach local dining enthusiasts with stunning visual ads.',
+            points: [
+              'Awareness Campaign: Video ads showing restaurant ambiance (1km–10km radius)',
+              'Consideration Campaign: Carousel of top dishes to people who visited your website',
+              'Conversion Campaign: Reservation-focused CTA (e.g., "Book a Table", "Reserve Now") to warm audiences and lookalikes',
+              'Retargeting: Show ads to website visitors who didn\'t complete a reservation',
+              'Custom Audiences: Upload customer email list and retarget with VIP offers',
+              'Lookalike Audiences: Target people similar to your existing customers',
+            ],
+          },
+          {
+            type: 'tips',
+            title: 'Meta Ads Best Practices',
+            items: [
+              'Use video ads (15 sec): 3x higher engagement than static images',
+              'Test 3–5 creative variants per campaign — let data pick the winner',
+              'Frequency cap: Max 3 impressions per person per week to avoid ad fatigue',
+              'Run ads Tuesday–Thursday for highest engagement in restaurant sector',
+              'Always include a clear CTA button: reservation booking, information request, or phone contact',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'retargeting',
+        name: 'Retargeting Campaigns',
+        description: 'Re-engage website visitors and social media engagers who showed interest but didn\'t convert to reservations.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Recover Lost Leads',
+        content: [
+          {
+            type: 'overview',
+            title: 'Why Retargeting Converts 3x More',
+            body: 'Only 2–5% of website visitors book on their first visit. Retargeting brings back the other 95–98% with targeted reminders. Retargeted ads have a 10x higher click-through rate than standard display ads.',
+          },
+          {
+            type: 'checklist',
+            title: 'Retargeting Setup',
+            items: [
+              'Install Meta Pixel on your website',
+              'Install Google Tag Manager and conversion tracking',
+              'Create audiences: website visitors (7 days, 30 days), menu page viewers, reservation page abandoners',
+              'Design specific retargeting ads: Urgency-driven messaging focused on reservation conversion (e.g., limited availability, time-sensitive offers)',
+              'Set up dynamic ads showing dishes the user previously viewed',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 7. CONTENT MARKETING ──────────────────────────────────────────────────
+  {
+    id: 'content-marketing',
+    name: 'Content Marketing',
+    iconName: 'Camera',
+    color: '#8bc34a',
+    description: 'Create compelling, shareable content that builds brand authority, drives organic discovery, and keeps your audience engaged between visits.',
+    phases: ['launch', 'ongoing'],
+    stats: [
+      { label: 'Content Types', value: '6+' },
+      { label: 'Posting Freq.', value: 'Daily' },
+      { label: 'SEO Value', value: 'High' },
+    ],
+    subTechniques: [
+      {
+        id: 'food-photography',
+        name: 'Food Photography & Videography',
+        description: 'Professional and in-house food photography that creates an aspirational brand image across all digital platforms.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Visual Foundation',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Photography Investment Strategy',
+            body: 'Your images are your most important marketing asset. People eat with their eyes first — especially online.',
+            points: [
+              'Hire a professional food photographer for a quarterly content shoot',
+              'Invest in proper lighting equipment for daily in-house photography',
+              'Train one staff member as the in-house content creator',
+              'Create a "plating for the camera" protocol for hero dishes',
+              'Shoot in natural light (midday) when possible for best results',
+              'Build a library of 200+ images before launch for 6+ months of content',
+            ],
+          },
+          {
+            type: 'checklist',
+            title: 'Content Production Checklist',
+            items: [
+              'Launch content shoot: 5+ images per dish on the menu',
+              'Ambiance shots: Dining room, bar, private dining area, exterior',
+              'Process videos: plating, pouring, slicing — for Reels and TikTok',
+              'Team portraits: Chef, key staff — for brand humanisation',
+              '"Hero video": 60-second brand film for website and YouTube',
+              'Seasonal photography for each quarterly menu change',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'blog-storytelling',
+        name: 'Blog & Storytelling',
+        description: 'SEO-optimised blog content that tells the restaurant\'s story, showcases the team, and drives organic search traffic.',
+        phases: ['ongoing'],
+        badge: 'SEO Driver',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Blog Content Ideas',
+            items: [
+              '"Behind the Dish: The Story of Our Signature [Dish Name]"',
+              '"Meet Our Executive Chef: The Vision Behind Boss Signature Dining"',
+              '"The Art of Fine Dining: fine dining etiquette and experience expectations (targets \'first-time fine dining\' search intent)"',
+              '"Our Wine List: A Curated Journey Through [Region]s"',
+              '"5 Special Occasions Perfect for Boss Signature Dining"',
+              '"How We Source Our Ingredients: Local, Fresh, Seasonal"',
+              '"Planning a Corporate Dinner in [City]? Here\'s Why Choose Us"',
+              'Monthly: "What\'s New This [Month] at Boss Signature Dining"',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'behind-the-scenes',
+        name: 'Behind-the-Scenes Content',
+        description: 'Authentic, humanising content that shows the people, passion, and process behind Boss Signature Dining.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Humanises Brand',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Behind-the-Scenes Content Ideas',
+            items: [
+              '"Good morning, kitchen" — morning prep time-lapse',
+              'Chef\'s recipe creation process — testing a new dish',
+              'Market day — sourcing fresh ingredients',
+              'Staff meeting / team briefing before service',
+              'Setting up for a special event',
+              '"How we make our signature sauce/dessert"',
+              'Customer first-bite reactions (with permission)',
+              'Milestone celebrations (first 100 customers, 100 reviews, etc.)',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 8. EMAIL & SMS MARKETING ──────────────────────────────────────────────
+  {
+    id: 'email-sms',
+    name: 'Email & SMS Marketing',
+    iconName: 'Mail',
+    color: '#ff9800',
+    description: 'Direct communication channels that deliver personalised offers, event invitations, and brand updates to a curated list of opted-in customers.',
+    phases: ['pre-launch', 'launch', 'ongoing'],
+    stats: [
+      { label: 'Email Open Rate', value: '35%+' },
+      { label: 'SMS Open Rate', value: '98%' },
+      { label: 'Target List Size', value: '2,000+' },
+    ],
+    subTechniques: [
+      {
+        id: 'newsletter',
+        name: 'Email Newsletter',
+        description: 'Monthly or bi-weekly email newsletter to maintain relationships with your dining community.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Relationship Builder',
+        content: [
+          {
+            type: 'schedule',
+            title: 'Email Newsletter Calendar',
+            schedule: [
+              { day: 'Grand Opening Week', time: 'Tuesday', content: 'Welcome email to all subscribers: "Operational status announcement and first-visit incentive offer"' },
+              { day: 'Bi-Weekly', time: 'Tuesday', content: 'What\'s New: New dishes, upcoming events, chef\'s note' },
+              { day: 'Monthly', time: '1st Tuesday', content: 'Monthly Spotlight: Featured dish, event recap, customer story' },
+              { day: 'Seasonal', time: 'Varies', content: 'Seasonal menu launch email with photography' },
+              { day: 'Birthday Month', time: 'Automated', content: 'Personalised birthday offer: 20% off during birthday month' },
+            ],
+          },
+          {
+            type: 'tips',
+            title: 'Email Marketing Tips',
+            items: [
+              'Subject lines under 50 characters get 12% higher open rates',
+              'Use recipient\'s first name in subject: "[Name], your table is waiting..."',
+              'Include ONE clear CTA per email (reservation conversion or event registration)',
+              'Mobile-optimise: 60% of emails are opened on mobile',
+              'Send at 7 AM or 7 PM for highest open rates',
+              'A/B test subject lines to optimise open rates over time',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sms-campaigns',
+        name: 'SMS & WhatsApp Campaigns',
+        description: 'High-impact direct messaging for time-sensitive offers and reservation reminders.',
+        phases: ['launch', 'ongoing'],
+        badge: '98% Open Rate',
+        content: [
+          {
+            type: 'strategy',
+            title: 'SMS Campaign Types',
+            body: 'SMS should be used sparingly (max 2–3 per month) for maximum impact.',
+            points: [
+              'Flash offers: "Tonight only — 20% off for groups of 4. Reply YES to reserve."',
+              'Event reminders: "Confirm attendance and provide reservation/access details 24 hours before event"',
+              'Limited availability: "Communicate limited capacity to drive booking urgency during high-demand periods"',
+              'VIP exclusive: "Boss VIP Club — 30% off this Sunday. Show this message."',
+              'Re-engagement: "[Name], it\'s been 6 weeks! We miss you. 25% off your next visit."',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'automated-sequences',
+        name: 'Email Automation Sequences',
+        description: 'Automated email sequences triggered by customer actions to nurture relationships and drive repeat visits.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Set & Forget',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Automation Sequences to Set Up',
+            items: [
+              'Welcome sequence (3 emails): Operational announcement, Brand/menu positioning, First-visit incentive',
+              'Post-dining sequence (2 emails): Thank you + review request → Return offer',
+              'Birthday sequence: 2 weeks before, 1 week before, on birthday',
+              'Re-engagement sequence: 60-day inactive → 90-day inactive → Win-back offer',
+              'Loyalty milestone: "You\'ve earned Bronze/Silver/Gold status" announcement',
+              'Event booking confirmation: Confirm reservation details, provide logistics, and set expectations for guest experience',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 9. CUSTOMER LOYALTY & RETENTION ──────────────────────────────────────
+  {
+    id: 'loyalty-retention',
+    name: 'Customer Loyalty & Retention',
+    iconName: 'Heart',
+    color: '#f44336',
+    description: 'Convert first-time visitors into regulars through a structured loyalty programme, personalised experiences, and consistent value delivery.',
+    phases: ['launch', 'ongoing'],
+    stats: [
+      { label: 'Loyalty Cost', value: '5x cheaper', },
+      { label: 'Return Rate Target', value: '40%+' },
+      { label: 'Loyalty Revenue', value: '20%+ of total' },
+    ],
+    subTechniques: [
+      {
+        id: 'loyalty-programme',
+        name: 'Boss Loyalty Programme',
+        description: 'A tiered loyalty programme that rewards frequent diners and creates aspirational tiers.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Core Retention Tool',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Tiered Loyalty Structure',
+            body: 'A tiered system creates aspiration — customers spend more to reach higher tiers with better rewards.',
+            points: [
+              'Bronze (0–3 visits): Retention incentives include welcome gift, birthday discount (15%), and booking priority',
+              'Silver (4–9 visits): 10% off every visit, monthly exclusive event access, free dessert on anniversary',
+              'Gold (10–19 visits): 15% off, complimentary welcome drink, invitation to Chef\'s Table events',
+              'Platinum (20+ visits): 20% off, personal dining concierge, exclusive annual VIP dinner invitation',
+              'Earn points: ₦100 spent = 1 point; redeem at ₦200 per point',
+            ],
+          },
+          {
+            type: 'checklist',
+            title: 'Loyalty Programme Setup',
+            items: [
+              'Choose a loyalty platform (Stamp Me, Yotpo, or custom QR-based system)',
+              'Design digital loyalty card and branded QR code',
+              'Train all staff on enrolment process — enrol every new customer',
+              'Create loyalty programme explainer for table cards and website',
+              'Set up automated tier upgrade notifications via email/WhatsApp',
+              'Launch with "Join tonight and get your first loyalty reward" offer',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'referral-programme',
+        name: 'Referral Programme',
+        description: 'Turn happy customers into brand ambassadors with a rewarding referral scheme.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Organic Growth',
+        content: [
+          {
+            type: 'strategy',
+            title: 'Boss Referral Programme',
+            body: '"Give ₦2,000, Get ₦2,000" — the most effective referral incentive structure for restaurants.',
+            points: [
+              'Refer a friend who dines: referrer gets ₦2,000 voucher off next visit',
+              'New guest gets 15% off their first visit (referral bonus)',
+              'Track via unique referral codes given to each loyalty member',
+              'Share referral link via WhatsApp, Instagram Stories, and email',
+              'Monthly "Top Referrer" recognition — featured on social media',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'vip-experience',
+        name: 'VIP Customer Experience',
+        description: 'Personalised premium service touches that make top customers feel uniquely valued.',
+        phases: ['ongoing'],
+        badge: 'Premium Retention',
+        content: [
+          {
+            type: 'checklist',
+            title: 'VIP Experience Programme',
+            items: [
+              'Maintain CRM database with customer preferences, allergies, occasions',
+              'Personalised table setup for returning VIPs (preferred seating, drinks ready)',
+              'Handwritten thank-you notes for milestone visits (10th, 20th visit)',
+              'Exclusive "Chef\'s Tasting Preview" — VIPs taste new menu before launch',
+              'Annual VIP Black-Tie Dinner — invitation-only for Platinum members',
+              'Priority reservations during peak times and holidays for VIP members',
+              'Monthly "Boss Table" — exclusive 6-seat dining experience with the chef',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ── 10. COMMUNITY & PARTNERSHIPS ──────────────────────────────────────────
+  {
+    id: 'community-partnerships',
+    name: 'Community & Partnerships',
+    iconName: 'Handshake',
+    color: '#607d8b',
+    description: 'Embed Boss Signature Dining into the local community through partnerships, sponsorships, and charitable initiatives that build brand love.',
+    phases: ['launch', 'ongoing'],
+    stats: [
+      { label: 'Partner Targets', value: '15+' },
+      { label: 'Community Events', value: '6/year' },
+      { label: 'Brand Sentiment', value: 'Positive' },
+    ],
+    subTechniques: [
+      {
+        id: 'business-partnerships',
+        name: 'Local Business Partnerships',
+        description: 'Strategic alliances with complementary local businesses for cross-promotion and mutual customer sharing.',
+        phases: ['launch', 'ongoing'],
+        badge: 'Cross-Promotion',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Target Partnership Businesses',
+            items: [
+              'Local 4–5 star hotels: preferred restaurant recommendation for guests',
+              'Event planners: preferred venue for corporate and private events',
+              'Wedding coordinators: preferred rehearsal dinner and post-wedding restaurant',
+              'Luxury car dealerships: "dining experience" as part of premium packages',
+              'High-end beauty salons and spas: cross-promotional voucher exchange',
+              'Corporate offices in the area: lunch/dinner catering and client entertainment',
+              'Wine merchants: wine pairing dinners and exclusive wine launches',
+              'Local theatres/venues: pre-show dining partnership',
+            ],
+          },
+          {
+            type: 'strategy',
+            title: 'Partnership Structure',
+            body: 'Create clear, mutually beneficial partnership agreements.',
+            points: [
+              'Hotel Partnership: Concierge recommends BSD → We offer 10% commission or reciprocal service',
+              'Cross-Voucher: Partners receive BSD dining vouchers to give clients; we display their materials',
+              'Collaborative Events: Host joint events (wine launch at BSD, beauty pop-up in lobby)',
+              'Corporate Accounts: Monthly billing arrangement for regular corporate clients',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'community-events',
+        name: 'Community Engagement & CSR',
+        description: 'Charitable initiatives and community events that build local brand love and positive media coverage.',
+        phases: ['ongoing'],
+        badge: 'Brand Love',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Community Initiatives',
+            items: [
+              'Monthly "Community Table": 10% of a specific evening\'s proceeds go to a local charity',
+              'Partner with local culinary schools: intern programme and scholarship funding',
+              'Annual "Feed the City" initiative: donate meals on a community day',
+              'Local school visits: chef teaches kids about fine dining and nutrition',
+              'Sponsor local arts and culture events — branded presence at community events',
+              '"Meals for Milestones": Donate a dining voucher to every local award ceremony',
+            ],
+          },
+        ],
+      },
+      {
+        id: 'sponsorships',
+        name: 'Local Sponsorships',
+        description: 'Strategic sponsorship of local events and organisations to increase brand visibility and association.',
+        phases: ['ongoing'],
+        badge: 'Visibility',
+        content: [
+          {
+            type: 'checklist',
+            title: 'Sponsorship Opportunities',
+            items: [
+              'Local food festivals — branded presence as premium dining sponsor',
+              'Business awards ceremonies — "Best Restaurant" category sponsor',
+              'Local sports teams or charity galas — brand on materials',
+              'City lifestyle events — food and dining pavilion',
+              'Corporate networking events — catering/hospitality sponsor',
+            ],
+          },
+        ],
+      },
+    ],
+  },
+];
+
+// ─── QUICK STATS ──────────────────────────────────────────────────────────────
+
+export const quickStats = [
+  { label: 'Marketing Techniques', value: '10', icon: 'Layers' },
+  { label: 'Sub-Techniques', value: '35+', icon: 'GitBranch' },
+  { label: 'Launch Date', value: 'June 20', icon: 'Calendar' },
+  { label: 'Strategy Phases', value: '3', icon: 'TrendingUp' },
+];

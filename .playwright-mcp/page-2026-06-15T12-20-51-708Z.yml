@@ -1,0 +1,341 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - link "Boss Signature Dining Boss Signature Dining" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img "Boss Signature Dining" [ref=e6]
+      - generic [ref=e7]:
+        - generic [ref=e8]: Boss
+        - generic [ref=e9]: Signature Dining
+    - list [ref=e10]:
+      - listitem [ref=e11]:
+        - link "Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+          - text: Home
+      - listitem [ref=e14]:
+        - link "Strategy" [ref=e15] [cursor=pointer]:
+          - /url: /strategy
+      - listitem [ref=e16]:
+        - link "Pre-Launch" [ref=e17] [cursor=pointer]:
+          - /url: /pre-launch
+      - listitem [ref=e18]:
+        - link "Launch Phase" [ref=e19] [cursor=pointer]:
+          - /url: /launch
+      - listitem [ref=e20]:
+        - link "Ongoing" [ref=e21] [cursor=pointer]:
+          - /url: /ongoing
+      - listitem [ref=e22]:
+        - link "All Techniques" [ref=e23] [cursor=pointer]:
+          - /url: /techniques
+  - main [ref=e24]:
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - img [ref=e28]
+          - generic [ref=e30]: Grand Opening
+          - img [ref=e31]
+        - heading "Boss Signature Dining" [level=1] [ref=e33]:
+          - text: Boss Signature
+          - text: Dining
+        - paragraph [ref=e34]: Where Every Dish Tells a Story
+        - generic [ref=e35]:
+          - img [ref=e36]
+          - generic [ref=e38]:
+            - text: Launching
+            - strong [ref=e39]: June 20, 2026
+        - generic [ref=e41]:
+          - paragraph [ref=e42]: Grand Opening Countdown
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - generic [ref=e45]: "05"
+              - generic [ref=e46]: Days
+            - generic [ref=e50]:
+              - generic [ref=e51]: "00"
+              - generic [ref=e52]: Hours
+            - generic [ref=e56]:
+              - generic [ref=e57]: "39"
+              - generic [ref=e58]: Minutes
+            - generic [ref=e62]:
+              - generic [ref=e63]: "08"
+              - generic [ref=e64]: Seconds
+          - generic [ref=e65]:
+            - generic [ref=e66]: 📅
+            - generic [ref=e67]: June 20, 2026 at 6:00 PM
+        - generic [ref=e68]:
+          - link "Explore Strategy" [ref=e69] [cursor=pointer]:
+            - /url: /strategy
+            - text: Explore Strategy
+            - img [ref=e70]
+          - link "View Techniques" [ref=e72] [cursor=pointer]:
+            - /url: /techniques
+            - text: View Techniques
+            - img [ref=e73]
+      - generic [ref=e77]:
+        - generic [ref=e79]:
+          - img [ref=e80]
+          - generic [ref=e84]: "10"
+          - generic [ref=e85]: Marketing Techniques
+        - generic [ref=e87]:
+          - img [ref=e88]
+          - generic [ref=e92]: 35+
+          - generic [ref=e93]: Sub-Techniques
+        - generic [ref=e95]:
+          - img [ref=e96]
+          - generic [ref=e98]: June 20
+          - generic [ref=e99]: Launch Date
+        - generic [ref=e101]:
+          - img [ref=e102]
+          - generic [ref=e105]: "3"
+          - generic [ref=e106]: Strategy Phases
+      - generic [ref=e108]:
+        - generic [ref=e110]:
+          - paragraph [ref=e111]: Complete Strategy
+          - heading "The Complete Strategy" [level=2] [ref=e112]
+          - paragraph [ref=e113]: A three-phase marketing plan designed to launch, ignite, and sustain Boss Signature Dining's dominance.
+        - generic [ref=e114]:
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - text: 5 Days
+              - heading "Pre-Launch" [level=3] [ref=e118]
+              - paragraph [ref=e119]: June 15 – June 19, 2026
+            - paragraph [ref=e120]: Build Anticipation & Lay the Foundation
+            - generic [ref=e121]:
+              - generic [ref=e122]:
+                - generic [ref=e123]: 1,000+
+                - generic [ref=e124]: Social Followers Target
+              - generic [ref=e125]:
+                - generic [ref=e126]: 300+
+                - generic [ref=e127]: Email Subscribers
+              - generic [ref=e128]:
+                - generic [ref=e129]: 5+
+                - generic [ref=e130]: Press Mentions
+              - generic [ref=e131]:
+                - generic [ref=e132]: 20+
+                - generic [ref=e133]: Influencer Invites Sent
+            - link "Explore Phase" [ref=e134] [cursor=pointer]:
+              - /url: /pre-launch
+              - text: Explore Phase
+              - img [ref=e135]
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - text: 60 Days
+              - heading "Launch Phase" [level=3] [ref=e140]
+              - paragraph [ref=e141]: June 20 – August 20, 2026
+            - paragraph [ref=e142]: Ignite the Market & Drive Footfall
+            - generic [ref=e143]:
+              - generic [ref=e144]:
+                - generic [ref=e145]: 1,000+
+                - generic [ref=e146]: Monthly Covers
+              - generic [ref=e147]:
+                - generic [ref=e148]: 200+
+                - generic [ref=e149]: Google Reviews
+              - generic [ref=e150]:
+                - generic [ref=e151]: 50K+
+                - generic [ref=e152]: Social Reach / Week
+              - generic [ref=e153]:
+                - generic [ref=e154]: 500+
+                - generic [ref=e155]: Loyalty Members
+            - link "Explore Phase" [ref=e156] [cursor=pointer]:
+              - /url: /launch
+              - text: Explore Phase
+              - img [ref=e157]
+          - generic [ref=e160]:
+            - generic [ref=e161]:
+              - text: ∞ Evergreen
+              - heading "Ongoing Strategy" [level=3] [ref=e162]
+              - paragraph [ref=e163]: August 21, 2026 Onwards
+            - paragraph [ref=e164]: Sustain Growth & Dominate Locally
+            - generic [ref=e165]:
+              - generic [ref=e166]:
+                - generic [ref=e167]: 15%
+                - generic [ref=e168]: Monthly Revenue Growth
+              - generic [ref=e169]:
+                - generic [ref=e170]: 40%+
+                - generic [ref=e171]: Customer Return Rate
+              - generic [ref=e172]:
+                - generic [ref=e173]: Top 3
+                - generic [ref=e174]: Local SEO Rank
+              - generic [ref=e175]:
+                - generic [ref=e176]: 2,000+
+                - generic [ref=e177]: Loyalty Members
+            - link "Explore Phase" [ref=e178] [cursor=pointer]:
+              - /url: /ongoing
+              - text: Explore Phase
+              - img [ref=e179]
+      - generic [ref=e182]:
+        - generic [ref=e184]:
+          - paragraph [ref=e185]: The Playbook
+          - heading "10 Marketing Pillars" [level=2] [ref=e186]
+          - paragraph [ref=e187]: Every angle covered — from social media dominance to community partnerships.
+        - generic [ref=e188]:
+          - generic [ref=e190]:
+            - generic [ref=e191]: Social Media Marketing
+            - paragraph [ref=e192]: Dominate every relevant social platform with compelling visual content, consistent storytelling, and…
+            - generic [ref=e193]:
+              - generic [ref=e194]: pre-launch
+              - generic [ref=e195]: launch
+              - generic [ref=e196]: ongoing
+          - generic [ref=e198]:
+            - generic [ref=e199]: Local SEO
+            - paragraph [ref=e200]: Dominate local search results so that every person in your area searching for "fine dining near me" …
+            - generic [ref=e201]:
+              - generic [ref=e202]: pre-launch
+              - generic [ref=e203]: launch
+              - generic [ref=e204]: ongoing
+          - generic [ref=e206]:
+            - generic [ref=e207]: Physical & Traditional Marketing
+            - paragraph [ref=e208]: Tangible, real-world marketing materials and placements that build local awareness and reinforce the…
+            - generic [ref=e209]:
+              - generic [ref=e210]: pre-launch
+              - generic [ref=e211]: launch
+              - generic [ref=e212]: ongoing
+          - generic [ref=e214]:
+            - generic [ref=e215]: Event Marketing
+            - paragraph [ref=e216]: Create memorable dining experiences through events that generate buzz, social sharing, media coverag…
+            - generic [ref=e217]:
+              - generic [ref=e218]: pre-launch
+              - generic [ref=e219]: launch
+              - generic [ref=e220]: ongoing
+          - generic [ref=e222]:
+            - generic [ref=e223]: Influencer & PR Marketing
+            - paragraph [ref=e224]: Leverage food influencers, bloggers, and media to create authentic third-party endorsements that rea…
+            - generic [ref=e225]:
+              - generic [ref=e226]: pre-launch
+              - generic [ref=e227]: launch
+              - generic [ref=e228]: ongoing
+          - generic [ref=e230]:
+            - generic [ref=e231]: Digital Advertising
+            - paragraph [ref=e232]: Paid digital campaigns on Google, Meta (Facebook/Instagram), and other platforms to drive targeted t…
+            - generic [ref=e233]:
+              - generic [ref=e234]: launch
+              - generic [ref=e235]: ongoing
+        - link "Explore All Techniques" [ref=e238] [cursor=pointer]:
+          - /url: /techniques
+          - text: Explore All Techniques
+          - img [ref=e239]
+      - generic [ref=e244]:
+        - generic [ref=e245]:
+          - text: Featured Event
+          - heading "Grand Opening Celebration" [level=2] [ref=e246]
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - img [ref=e249]
+              - generic [ref=e251]: June 20, 2026
+            - generic [ref=e252]:
+              - img [ref=e253]
+              - generic [ref=e256]: Boss Signature Dining — Full Venue
+          - paragraph [ref=e257]: A spectacular grand opening evening open to the public and featuring live entertainment, signature cocktail reveals, and a chef's table experience. Attendance is by reservation with a limited walk-in section.
+          - list [ref=e258]:
+            - listitem [ref=e259]:
+              - img [ref=e260]
+              - generic [ref=e262]: Red carpet entrance with professional photography
+            - listitem [ref=e263]:
+              - img [ref=e264]
+              - generic [ref=e266]: Live saxophonist and ambient DJ
+            - listitem [ref=e267]:
+              - img [ref=e268]
+              - generic [ref=e270]: Complimentary welcome drink for all guests
+            - listitem [ref=e271]:
+              - img [ref=e272]
+              - generic [ref=e274]: Chef's Table experience (8 exclusive seats)
+            - listitem [ref=e275]:
+              - img [ref=e276]
+              - generic [ref=e278]: Unveiling of signature dishes with tableside presentation
+            - listitem [ref=e279]:
+              - img [ref=e280]
+              - generic [ref=e282]: Social media photo wall & hashtag campaign
+            - listitem [ref=e283]:
+              - img [ref=e284]
+              - generic [ref=e286]: Live streaming on Instagram & Facebook
+        - generic [ref=e287]:
+          - img [ref=e288]
+          - heading "Grand Opening Celebration" [level=3] [ref=e290]
+          - generic [ref=e291]: June 20, 2026
+          - paragraph [ref=e292]: An evening of fine dining, live entertainment, and unforgettable memories.
+          - link "View Launch Phase" [ref=e293] [cursor=pointer]:
+            - /url: /launch
+            - text: View Launch Phase
+            - img [ref=e294]
+      - generic [ref=e298]:
+        - heading "Ready to Launch?" [level=2] [ref=e299]
+        - paragraph [ref=e300]: The strategy is ready. The plan is in place. Every technique, every phase, every milestone — meticulously crafted for Boss Signature Dining's success.
+        - link "Start with Pre-Launch" [ref=e301] [cursor=pointer]:
+          - /url: /pre-launch
+          - text: Start with Pre-Launch
+          - img [ref=e302]
+  - contentinfo [ref=e304]:
+    - generic [ref=e305]:
+      - generic [ref=e306]:
+        - generic [ref=e307]:
+          - img "Boss Signature Dining" [ref=e308]
+          - generic [ref=e309]:
+            - generic [ref=e310]: Boss
+            - generic [ref=e311]: Signature Dining
+        - paragraph [ref=e312]: Where Every Dish Tells a Story
+        - paragraph [ref=e313]: A premier fine-dining destination crafted for those who appreciate culinary artistry, exceptional service, and an unforgettable atmosphere. Opening June 20, 2026.
+        - generic [ref=e314]:
+          - link "Instagram" [ref=e315] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e316]
+          - link "Facebook" [ref=e319] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e320]
+          - link "TikTok" [ref=e323] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e324]: Tt
+      - generic [ref=e325]:
+        - generic [ref=e326]: Quick Links
+        - list [ref=e327]:
+          - listitem [ref=e328]:
+            - link "Home" [ref=e329] [cursor=pointer]:
+              - /url: /
+              - text: Home
+          - listitem [ref=e331]:
+            - link "Marketing Strategy" [ref=e332] [cursor=pointer]:
+              - /url: /strategy
+              - text: Marketing Strategy
+          - listitem [ref=e334]:
+            - link "Pre-Launch Phase" [ref=e335] [cursor=pointer]:
+              - /url: /pre-launch
+              - text: Pre-Launch Phase
+          - listitem [ref=e337]:
+            - link "Launch Phase" [ref=e338] [cursor=pointer]:
+              - /url: /launch
+              - text: Launch Phase
+          - listitem [ref=e340]:
+            - link "Ongoing Strategy" [ref=e341] [cursor=pointer]:
+              - /url: /ongoing
+              - text: Ongoing Strategy
+          - listitem [ref=e343]:
+            - link "All Techniques" [ref=e344] [cursor=pointer]:
+              - /url: /techniques
+              - text: All Techniques
+      - generic [ref=e346]:
+        - generic [ref=e347]: Contact & Hours
+        - generic [ref=e348]:
+          - img [ref=e350]
+          - generic [ref=e353]: Fine Dining Experience · Coming 2026
+        - generic [ref=e354]:
+          - img [ref=e356]
+          - generic [ref=e358]: +1 (555) BSD-DINE
+        - generic [ref=e359]:
+          - img [ref=e361]
+          - generic [ref=e364]: hello@bosssignaturedining.com
+        - generic [ref=e365]:
+          - generic [ref=e366]: Opening Hours
+          - generic [ref=e367]:
+            - generic [ref=e368]: Monday – Thursday
+            - generic [ref=e369]: 12pm – 10pm
+          - generic [ref=e370]:
+            - generic [ref=e371]: Friday – Saturday
+            - generic [ref=e372]: 12pm – 11pm
+          - generic [ref=e373]:
+            - generic [ref=e374]: Sunday
+            - generic [ref=e375]: 1pm – 9pm
+          - generic [ref=e376]: 🗓 Grand Opening · June 20, 2026
+    - generic [ref=e378]:
+      - paragraph [ref=e379]: © 2026 Boss Signature Dining. All rights reserved. | Marketing Strategy by [BSD Team]
+      - generic [ref=e380]:
+        - link "Privacy Policy" [ref=e381] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms of Use" [ref=e382] [cursor=pointer]:
+          - /url: "#"

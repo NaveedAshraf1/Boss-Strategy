@@ -1,0 +1,178 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - link "Boss Signature Dining" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e10]: Boss
+        - generic [ref=e11]: Signature Dining
+    - list [ref=e12]:
+      - listitem [ref=e13]:
+        - link "Home" [ref=e14] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e15]:
+        - link "Strategy" [ref=e16] [cursor=pointer]:
+          - /url: /strategy
+      - listitem [ref=e17]:
+        - link "Pre-Launch" [ref=e18] [cursor=pointer]:
+          - /url: /pre-launch
+      - listitem [ref=e19]:
+        - link "Launch Phase" [ref=e20] [cursor=pointer]:
+          - /url: /launch
+      - listitem [ref=e21]:
+        - link "Ongoing" [ref=e22] [cursor=pointer]:
+          - /url: /ongoing
+      - listitem [ref=e23]:
+        - link "All Techniques" [ref=e24] [cursor=pointer]:
+          - /url: /techniques
+          - text: All Techniques
+  - main [ref=e26]:
+    - generic [ref=e27]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - link "Home" [ref=e31] [cursor=pointer]:
+            - /url: /
+          - img [ref=e32]
+          - generic [ref=e34]: Techniques Library
+        - generic [ref=e35]:
+          - paragraph [ref=e36]: Interactive Library
+          - heading "Marketing Techniques Library" [level=1] [ref=e37]:
+            - text: Marketing Techniques
+            - text: Library
+          - paragraph [ref=e38]: 35+ sub-techniques across 10 disciplines. Select any technique to explore detailed strategies, checklists, and action plans.
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - img [ref=e43]
+          - button "All" [ref=e45] [cursor=pointer]
+          - button "Pre-Launch" [ref=e46] [cursor=pointer]
+          - button "Launch" [ref=e47] [cursor=pointer]
+          - button "Ongoing" [ref=e48] [cursor=pointer]
+        - generic [ref=e49]:
+          - img [ref=e50]
+          - textbox "Search techniques…" [ref=e53]
+        - generic [ref=e54]: 10 of 10 shown
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e58]: 10 Techniques
+          - generic [ref=e59]:
+            - button "Social Media Marketing 4 sub-techniques" [ref=e60] [cursor=pointer]:
+              - generic [ref=e62]:
+                - generic [ref=e63]: Social Media Marketing
+                - generic [ref=e64]: 4 sub-techniques
+            - button "Local SEO 4 sub-techniques" [ref=e65] [cursor=pointer]:
+              - generic [ref=e67]:
+                - generic [ref=e68]: Local SEO
+                - generic [ref=e69]: 4 sub-techniques
+            - button "Physical & Traditional Marketing 4 sub-techniques" [ref=e70] [cursor=pointer]:
+              - generic [ref=e72]:
+                - generic [ref=e73]: Physical & Traditional Marketing
+                - generic [ref=e74]: 4 sub-techniques
+            - button "Event Marketing 3 sub-techniques" [ref=e75] [cursor=pointer]:
+              - generic [ref=e77]:
+                - generic [ref=e78]: Event Marketing
+                - generic [ref=e79]: 3 sub-techniques
+            - button "Influencer & PR Marketing 2 sub-techniques" [ref=e80] [cursor=pointer]:
+              - generic [ref=e82]:
+                - generic [ref=e83]: Influencer & PR Marketing
+                - generic [ref=e84]: 2 sub-techniques
+            - button "Digital Advertising 3 sub-techniques" [ref=e85] [cursor=pointer]:
+              - generic [ref=e87]:
+                - generic [ref=e88]: Digital Advertising
+                - generic [ref=e89]: 3 sub-techniques
+            - button "Content Marketing 3 sub-techniques" [ref=e90] [cursor=pointer]:
+              - generic [ref=e92]:
+                - generic [ref=e93]: Content Marketing
+                - generic [ref=e94]: 3 sub-techniques
+            - button "Email & SMS Marketing 3 sub-techniques" [ref=e95] [cursor=pointer]:
+              - generic [ref=e97]:
+                - generic [ref=e98]: Email & SMS Marketing
+                - generic [ref=e99]: 3 sub-techniques
+            - button "Customer Loyalty & Retention 3 sub-techniques" [ref=e100] [cursor=pointer]:
+              - generic [ref=e102]:
+                - generic [ref=e103]: Customer Loyalty & Retention
+                - generic [ref=e104]: 3 sub-techniques
+            - button "Community & Partnerships 3 sub-techniques" [ref=e105] [cursor=pointer]:
+              - generic [ref=e107]:
+                - generic [ref=e108]: Community & Partnerships
+                - generic [ref=e109]: 3 sub-techniques
+        - generic [ref=e111]:
+          - img [ref=e112]
+          - heading "Select a Technique" [level=3] [ref=e116]
+          - paragraph [ref=e117]: Choose a marketing technique from the sidebar to explore its sub-techniques, strategies, and detailed action plans.
+  - contentinfo [ref=e118]:
+    - generic [ref=e119]:
+      - generic [ref=e120]:
+        - generic [ref=e121]:
+          - img [ref=e123]
+          - generic [ref=e125]:
+            - generic [ref=e126]: Boss
+            - generic [ref=e127]: Signature Dining
+        - paragraph [ref=e128]: Where Every Dish Tells a Story
+        - paragraph [ref=e129]: A premier fine-dining destination crafted for those who appreciate culinary artistry, exceptional service, and an unforgettable atmosphere. Opening June 20, 2026.
+        - generic [ref=e130]:
+          - link "Instagram" [ref=e131] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e132]
+          - link "Facebook" [ref=e135] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e136]
+          - link "TikTok" [ref=e139] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e140]: Tt
+      - generic [ref=e141]:
+        - generic [ref=e142]: Quick Links
+        - list [ref=e143]:
+          - listitem [ref=e144]:
+            - link "Home" [ref=e145] [cursor=pointer]:
+              - /url: /
+              - text: Home
+          - listitem [ref=e147]:
+            - link "Marketing Strategy" [ref=e148] [cursor=pointer]:
+              - /url: /strategy
+              - text: Marketing Strategy
+          - listitem [ref=e150]:
+            - link "Pre-Launch Phase" [ref=e151] [cursor=pointer]:
+              - /url: /pre-launch
+              - text: Pre-Launch Phase
+          - listitem [ref=e153]:
+            - link "Launch Phase" [ref=e154] [cursor=pointer]:
+              - /url: /launch
+              - text: Launch Phase
+          - listitem [ref=e156]:
+            - link "Ongoing Strategy" [ref=e157] [cursor=pointer]:
+              - /url: /ongoing
+              - text: Ongoing Strategy
+          - listitem [ref=e159]:
+            - link "All Techniques" [ref=e160] [cursor=pointer]:
+              - /url: /techniques
+              - text: All Techniques
+      - generic [ref=e162]:
+        - generic [ref=e163]: Contact & Hours
+        - generic [ref=e164]:
+          - img [ref=e166]
+          - generic [ref=e169]: Fine Dining Experience · Coming 2026
+        - generic [ref=e170]:
+          - img [ref=e172]
+          - generic [ref=e174]: +1 (555) BSD-DINE
+        - generic [ref=e175]:
+          - img [ref=e177]
+          - generic [ref=e180]: hello@bosssignaturedining.com
+        - generic [ref=e181]:
+          - generic [ref=e182]: Opening Hours
+          - generic [ref=e183]:
+            - generic [ref=e184]: Monday – Thursday
+            - generic [ref=e185]: 12pm – 10pm
+          - generic [ref=e186]:
+            - generic [ref=e187]: Friday – Saturday
+            - generic [ref=e188]: 12pm – 11pm
+          - generic [ref=e189]:
+            - generic [ref=e190]: Sunday
+            - generic [ref=e191]: 1pm – 9pm
+          - generic [ref=e192]: 🗓 Grand Opening · June 20, 2026
+    - generic [ref=e194]:
+      - paragraph [ref=e195]: © 2026 Boss Signature Dining. All rights reserved. | Marketing Strategy by [BSD Team]
+      - generic [ref=e196]:
+        - link "Privacy Policy" [ref=e197] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms of Use" [ref=e198] [cursor=pointer]:
+          - /url: "#"

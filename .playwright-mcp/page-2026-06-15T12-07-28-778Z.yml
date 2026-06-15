@@ -1,0 +1,253 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - link "Boss Signature Dining" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - img [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e10]: Boss
+        - generic [ref=e11]: Signature Dining
+    - list [ref=e12]:
+      - listitem [ref=e13]:
+        - link "Home" [ref=e14] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=e15]:
+        - link "Strategy" [ref=e16] [cursor=pointer]:
+          - /url: /strategy
+      - listitem [ref=e17]:
+        - link "Pre-Launch" [ref=e18] [cursor=pointer]:
+          - /url: /pre-launch
+          - text: Pre-Launch
+      - listitem [ref=e20]:
+        - link "Launch Phase" [ref=e21] [cursor=pointer]:
+          - /url: /launch
+      - listitem [ref=e22]:
+        - link "Ongoing" [ref=e23] [cursor=pointer]:
+          - /url: /ongoing
+      - listitem [ref=e24]:
+        - link "All Techniques" [ref=e25] [cursor=pointer]:
+          - /url: /techniques
+  - main [ref=e26]:
+    - generic [ref=e27]:
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - link "Home" [ref=e31] [cursor=pointer]:
+            - /url: /
+          - img [ref=e32]
+          - link "Strategy" [ref=e34] [cursor=pointer]:
+            - /url: /strategy
+          - img [ref=e35]
+          - generic [ref=e37]: Pre-Launch
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - img [ref=e40]
+            - generic [ref=e45]: Pre-Launch Phase
+          - heading "5 Days to Launch" [level=1] [ref=e46]
+          - paragraph [ref=e47]: Build Anticipation & Lay the Foundation
+          - paragraph [ref=e48]: June 15 – June 19, 2026
+      - generic [ref=e50]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - img [ref=e54]
+            - generic [ref=e59]:
+              - generic [ref=e60]: LAUNCH IN 5 DAYS
+              - generic [ref=e61]: The runway is active — every hour counts before June 20.
+          - generic [ref=e62]: June 15–19, 2026
+        - generic [ref=e64]:
+          - paragraph [ref=e65]: The pre-launch window is your runway. In just 5 days, we ignite curiosity, build digital infrastructure, seed social media with teaser content, alert local press, and prepare every touchpoint to ensure a thunderous grand opening on June 20th.
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - generic [ref=e68]: 1,000+
+              - generic [ref=e69]: Social Followers Target
+            - generic [ref=e70]:
+              - generic [ref=e71]: 300+
+              - generic [ref=e72]: Email Subscribers
+            - generic [ref=e73]:
+              - generic [ref=e74]: 5+
+              - generic [ref=e75]: Press Mentions
+            - generic [ref=e76]:
+              - generic [ref=e77]: 20+
+              - generic [ref=e78]: Influencer Invites Sent
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - heading "Pre-Launch Checklist" [level=2] [ref=e82]
+            - generic [ref=e85]: 0/15
+          - generic [ref=e86]:
+            - generic [ref=e89]: Digital Setup
+            - generic [ref=e90]:
+              - generic [ref=e93] [cursor=pointer]: Create & verify Google My Business listing
+              - generic [ref=e96] [cursor=pointer]: Set up Instagram Business account (@BossSignatureDining)
+              - generic [ref=e99] [cursor=pointer]: Create Facebook Business page
+              - generic [ref=e102] [cursor=pointer]: Set up TikTok account with branded bio
+              - generic [ref=e105] [cursor=pointer]: Set up online reservation system (Google/OpenTable)
+          - generic [ref=e106]:
+            - generic [ref=e109]: Physical Marketing
+            - generic [ref=e110]:
+              - generic [ref=e113] [cursor=pointer]: Print and distribute 5,000 flyers in 5km radius
+              - generic [ref=e116] [cursor=pointer]: Install grand opening banner outside venue
+              - generic [ref=e119] [cursor=pointer]: Place posters in local businesses and community boards
+          - generic [ref=e120]:
+            - generic [ref=e123]: Content
+            - generic [ref=e124]:
+              - generic [ref=e127] [cursor=pointer]: Post 3 teaser images/Reels across all platforms
+              - generic [ref=e130] [cursor=pointer]: Publish countdown Stories to grand opening
+          - generic [ref=e131]:
+            - generic [ref=e134]: PR & Influencers
+            - generic [ref=e135]:
+              - generic [ref=e138] [cursor=pointer]: Send press release to 10+ local media outlets
+              - generic [ref=e141] [cursor=pointer]: Send 20+ personalised influencer invitations for preview
+          - generic [ref=e142]:
+            - generic [ref=e145]: Operations
+            - generic [ref=e146]:
+              - generic [ref=e149] [cursor=pointer]: Collect 300+ email & WhatsApp subscribers pre-launch
+              - generic [ref=e152] [cursor=pointer]: Brief all front-of-house staff on social media etiquette
+              - generic [ref=e155] [cursor=pointer]: Conduct professional food & interior photo shoot
+        - generic [ref=e157]:
+          - heading "Relevant Techniques" [level=2] [ref=e158]
+          - paragraph [ref=e159]: Click a technique to explore its sub-techniques and detailed content.
+          - generic [ref=e160]:
+            - button "Social Media Marketing (4 sub-techniques)" [ref=e162] [cursor=pointer]:
+              - generic [ref=e163]:
+                - generic [ref=e165]: Social Media Marketing
+                - generic [ref=e166]: (4 sub-techniques)
+              - img [ref=e167]
+            - button "Local SEO (4 sub-techniques)" [ref=e170] [cursor=pointer]:
+              - generic [ref=e171]:
+                - generic [ref=e173]: Local SEO
+                - generic [ref=e174]: (4 sub-techniques)
+              - img [ref=e175]
+            - button "Physical & Traditional Marketing (4 sub-techniques)" [ref=e178] [cursor=pointer]:
+              - generic [ref=e179]:
+                - generic [ref=e181]: Physical & Traditional Marketing
+                - generic [ref=e182]: (4 sub-techniques)
+              - img [ref=e183]
+            - button "Event Marketing (3 sub-techniques)" [ref=e186] [cursor=pointer]:
+              - generic [ref=e187]:
+                - generic [ref=e189]: Event Marketing
+                - generic [ref=e190]: (3 sub-techniques)
+              - img [ref=e191]
+            - button "Influencer & PR Marketing (2 sub-techniques)" [ref=e194] [cursor=pointer]:
+              - generic [ref=e195]:
+                - generic [ref=e197]: Influencer & PR Marketing
+                - generic [ref=e198]: (2 sub-techniques)
+              - img [ref=e199]
+            - button "Email & SMS Marketing (3 sub-techniques)" [ref=e202] [cursor=pointer]:
+              - generic [ref=e203]:
+                - generic [ref=e205]: Email & SMS Marketing
+                - generic [ref=e206]: (3 sub-techniques)
+              - img [ref=e207]
+        - generic [ref=e210]:
+          - heading "Pre-Launch Event" [level=2] [ref=e211]
+          - generic [ref=e212]:
+            - generic [ref=e213]:
+              - text: Invitation Only
+              - heading "Soft Opening & Influencer Preview" [level=3] [ref=e214]
+              - generic [ref=e215]:
+                - generic [ref=e216]:
+                  - img [ref=e217]
+                  - generic [ref=e219]: June 19, 2026
+                - generic [ref=e220]:
+                  - img [ref=e221]
+                  - generic [ref=e224]: Boss Signature Dining — Main Dining Hall
+                - generic [ref=e225]:
+                  - img [ref=e226]
+                  - generic [ref=e231]: 30–50 influencers, bloggers & press
+              - paragraph [ref=e232]: An exclusive, invitation-only soft opening for 30–50 influencers, food bloggers, and local press. Guests experience the full menu and ambiance 24 hours before the public launch.
+            - generic [ref=e233]:
+              - heading "Event Highlights" [level=4] [ref=e234]
+              - list [ref=e235]:
+                - listitem [ref=e236]:
+                  - img [ref=e237]
+                  - generic [ref=e239]: Curated 5-course tasting menu
+                - listitem [ref=e240]:
+                  - img [ref=e241]
+                  - generic [ref=e243]: Meet the Executive Chef session
+                - listitem [ref=e244]:
+                  - img [ref=e245]
+                  - generic [ref=e247]: Exclusive photo-worthy plating stations
+                - listitem [ref=e248]:
+                  - img [ref=e249]
+                  - generic [ref=e251]: Live coverage by 3+ food bloggers
+                - listitem [ref=e252]:
+                  - img [ref=e253]
+                  - generic [ref=e255]: Personalised gift bags for attendees
+        - 'link "Next: Launch Phase" [ref=e258] [cursor=pointer]':
+          - /url: /launch
+          - text: "Next: Launch Phase"
+          - img [ref=e259]
+  - contentinfo [ref=e261]:
+    - generic [ref=e262]:
+      - generic [ref=e263]:
+        - generic [ref=e264]:
+          - img [ref=e266]
+          - generic [ref=e268]:
+            - generic [ref=e269]: Boss
+            - generic [ref=e270]: Signature Dining
+        - paragraph [ref=e271]: Where Every Dish Tells a Story
+        - paragraph [ref=e272]: A premier fine-dining destination crafted for those who appreciate culinary artistry, exceptional service, and an unforgettable atmosphere. Opening June 20, 2026.
+        - generic [ref=e273]:
+          - link "Instagram" [ref=e274] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e275]
+          - link "Facebook" [ref=e278] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e279]
+          - link "TikTok" [ref=e282] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e283]: Tt
+      - generic [ref=e284]:
+        - generic [ref=e285]: Quick Links
+        - list [ref=e286]:
+          - listitem [ref=e287]:
+            - link "Home" [ref=e288] [cursor=pointer]:
+              - /url: /
+              - text: Home
+          - listitem [ref=e290]:
+            - link "Marketing Strategy" [ref=e291] [cursor=pointer]:
+              - /url: /strategy
+              - text: Marketing Strategy
+          - listitem [ref=e293]:
+            - link "Pre-Launch Phase" [ref=e294] [cursor=pointer]:
+              - /url: /pre-launch
+              - text: Pre-Launch Phase
+          - listitem [ref=e296]:
+            - link "Launch Phase" [ref=e297] [cursor=pointer]:
+              - /url: /launch
+              - text: Launch Phase
+          - listitem [ref=e299]:
+            - link "Ongoing Strategy" [ref=e300] [cursor=pointer]:
+              - /url: /ongoing
+              - text: Ongoing Strategy
+          - listitem [ref=e302]:
+            - link "All Techniques" [ref=e303] [cursor=pointer]:
+              - /url: /techniques
+              - text: All Techniques
+      - generic [ref=e305]:
+        - generic [ref=e306]: Contact & Hours
+        - generic [ref=e307]:
+          - img [ref=e309]
+          - generic [ref=e312]: Fine Dining Experience · Coming 2026
+        - generic [ref=e313]:
+          - img [ref=e315]
+          - generic [ref=e317]: +1 (555) BSD-DINE
+        - generic [ref=e318]:
+          - img [ref=e320]
+          - generic [ref=e323]: hello@bosssignaturedining.com
+        - generic [ref=e324]:
+          - generic [ref=e325]: Opening Hours
+          - generic [ref=e326]:
+            - generic [ref=e327]: Monday – Thursday
+            - generic [ref=e328]: 12pm – 10pm
+          - generic [ref=e329]:
+            - generic [ref=e330]: Friday – Saturday
+            - generic [ref=e331]: 12pm – 11pm
+          - generic [ref=e332]:
+            - generic [ref=e333]: Sunday
+            - generic [ref=e334]: 1pm – 9pm
+          - generic [ref=e335]: 🗓 Grand Opening · June 20, 2026
+    - generic [ref=e337]:
+      - paragraph [ref=e338]: © 2026 Boss Signature Dining. All rights reserved. | Marketing Strategy by [BSD Team]
+      - generic [ref=e339]:
+        - link "Privacy Policy" [ref=e340] [cursor=pointer]:
+          - /url: "#"
+        - link "Terms of Use" [ref=e341] [cursor=pointer]:
+          - /url: "#"

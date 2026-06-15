@@ -1,0 +1,138 @@
+Boss Signature Dining — Raw Materials
+
+Created: June 15, 2026
+
+═══════════════════════════════════════════════════════════════════
+
+PRIVATE FEEDBACK STRATEGY
+"Tell me what you don't like, so I can help you fix it"
+
+OBJECTIVE:
+Prevent negative public reviews by offering customers a private, direct
+feedback channel that goes straight to management. This protects the
+restaurant's online reputation while still capturing valuable insights to
+improve the dining experience.
+
+═══════════════════════════════════════════════════════════════════
+
+IMPLEMENTATION CHANNELS:
+
+1. TABLESIDE FEEDBACK CARDS
+   - Small QR code cards on every table
+   - Message: "Tell us what you don't like, so we can help you fix it"
+   - Direct link to a private feedback form (not public reviews)
+   - Form includes: Name, contact (optional), visit date, issue details,
+     severity rating, preferred resolution
+   - Data goes directly to management dashboard — never public
+
+2. POST-DINING WhatsApp/Email
+   - Automated message 2 hours after dining:
+     "How was your experience? If anything wasn't perfect, please tell us
+      privately so we can fix it. We value your feedback."
+   - Direct link to private feedback form
+   - For positive experiences: "We'd love a public review on Google!"
+
+3. RECEIPT FEEDBACK LINK
+   - QR code on digital and printed receipts
+   - "Private feedback — help us improve" vs "Public review — help others find us"
+   - Clear distinction between private feedback and public reviews
+
+4. STAFF PROTOCOL
+   - Train staff to ask: "Is everything perfect? If not, please let us know
+     right now so we can fix it before you leave."
+   - Empower staff to resolve issues immediately (comp dessert, drink, discount)
+   - If issue can't be resolved: offer private feedback card
+
+5. MANAGEMENT FOLLOW-UP
+   - All private feedback reviewed within 24 hours
+   - Personal response to every submission
+   - For serious issues: personal call from manager
+   - For resolved issues: "Thanks for helping us improve — here's a voucher
+     for your next visit"
+
+═══════════════════════════════════════════════════════════════════
+
+MESSAGING GUIDELINES:
+
+DO SAY:
+- "Tell us what you don't like, so we can help you fix it"
+- "Your private feedback helps us improve"
+- "We want every visit to be perfect — let us know if it wasn't"
+- "Share concerns directly with management"
+
+DON'T SAY:
+- "Don't leave a bad review"
+- "Please give us 5 stars"
+- "Only leave positive reviews"
+- Anything that sounds defensive or manipulative
+
+═══════════════════════════════════════════════════════════════════
+
+PRIVATE FEEDBACK FORM FIELDS:
+
+Required:
+- Visit date
+- Issue category (food, service, ambiance, other)
+- Description of the issue
+- Severity rating (1-5)
+
+Optional:
+- Name
+- Contact (email/phone)
+- Table number
+- Staff member involved
+- Preferred resolution (discount, apology, voucher, other)
+
+═══════════════════════════════════════════════════════════════════
+
+INCENTIVES FOR PRIVATE FEEDBACK:
+
+- Every private feedback submission: 10% off next visit voucher
+- For constructive feedback that leads to improvement: VIP status upgrade
+- For reporting serious issues resolved: Complimentary dessert on next visit
+
+═══════════════════════════════════════════════════════════════════
+
+METRICS TO TRACK:
+
+- Private feedback submissions per week
+- Issues resolved within 24 hours
+- Issues resolved on-site by staff
+- Public review rate vs private feedback rate
+- Customer satisfaction score from private feedback
+- Repeat visit rate from customers who gave private feedback
+
+═══════════════════════════════════════════════════════════════════
+
+WHY THIS WORKS:
+
+1. PROTECTS ONLINE REPUTATION
+   - Negative feedback stays private
+   - Only positive experiences become public reviews
+   - Google rating stays high
+
+2. BUILDS CUSTOMER TRUST
+   - Shows the restaurant genuinely cares
+   - Customers feel heard and valued
+   - Issues get resolved quickly
+
+3. IMPROVES OPERATIONS
+   - Management gets real, unfiltered feedback
+   - Patterns in complaints reveal operational issues
+   - Continuous improvement loop
+
+4. TURNS CRITICS INTO ADVOCATES
+   - Resolved issues often create loyal customers
+   - "They fixed it" stories are powerful
+   - Personal follow-up creates emotional connection
+
+═══════════════════════════════════════════════════════════════════
+
+INTEGRATION WITH EXISTING STRATEGY:
+
+- Add to Loyalty Programme: Members get priority feedback response
+- Add to WhatsApp Business: Direct feedback channel button
+- Add to Google My Business: "Private feedback" link in description
+- Add to staff training: Annual refresher on feedback protocol
+- Add to Pre-Launch: Set up feedback form and management dashboard
+- Add to Launch Phase: Launch with "Tell us" campaign
