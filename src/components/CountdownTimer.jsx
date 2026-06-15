@@ -15,10 +15,25 @@ function pad(n) {
   return String(n).padStart(2, '0');
 }
 
+/* Track viewport width so the timer can scale down on small screens */
+function useIsMobile(breakpoint = 520) {
+  const [isMobile, setIsMobile] = useState(
+    () => typeof window !== 'undefined' && window.innerWidth <= breakpoint
+  );
+
+  useEffect(() => {
+    const onResize = () => setIsMobile(window.innerWidth <= breakpoint);
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, [breakpoint]);
+
+  return isMobile;
+}
+
 /* ─────────────────────────────────────────────────────────────────────────────
    Individual unit box — animates when the value changes
 ───────────────────────────────────────────────────────────────────────────── */
-function UnitBox({ value, label }) {
+function UnitBox({ value, label, isMobile }) {
   const prevValueRef = useRef(value);
   const [animate, setAnimate] = useState(false);
 
@@ -38,9 +53,9 @@ function UnitBox({ value, label }) {
     justifyContent: 'center',
     background: '#1c1c2e',
     border: '1px solid rgba(212, 168, 67, 0.3)',
-    borderRadius: '12px',
-    padding: '20px 16px',
-    minWidth: '80px',
+    borderRadius: isMobile ? '10px' : '12px',
+    padding: isMobile ? '12px 6px' : '20px 16px',
+    minWidth: isMobile ? '58px' : '80px',
     flex: '0 0 auto',
     position: 'relative',
     overflow: 'hidden',
@@ -55,7 +70,7 @@ function UnitBox({ value, label }) {
 
   const numberStyle = {
     fontFamily: "'Playfair Display', serif",
-    fontSize: '48px',
+    fontSize: isMobile ? '32px' : '48px',
     fontWeight: 700,
     color: '#d4a843',
     lineHeight: 1,
@@ -69,11 +84,11 @@ function UnitBox({ value, label }) {
 
   const labelStyle = {
     fontFamily: "'Inter', sans-serif",
-    fontSize: '11px',
+    fontSize: isMobile ? '9px' : '11px',
     color: '#9a9ab0',
     textTransform: 'uppercase',
-    letterSpacing: '2px',
-    marginTop: '8px',
+    letterSpacing: isMobile ? '1px' : '2px',
+    marginTop: isMobile ? '6px' : '8px',
     fontWeight: 500,
   };
 
@@ -89,18 +104,19 @@ function UnitBox({ value, label }) {
 /* ─────────────────────────────────────────────────────────────────────────────
    Separator colon between units
 ───────────────────────────────────────────────────────────────────────────── */
-function Colon() {
+function Colon({ isMobile }) {
+  const dotSize = isMobile ? '4px' : '5px';
   return (
     <div style={{
       display: 'flex',
       flexDirection: 'column',
-      gap: '8px',
+      gap: isMobile ? '5px' : '8px',
       alignItems: 'center',
-      paddingBottom: '24px',
+      paddingBottom: isMobile ? '18px' : '24px',
       flexShrink: 0,
     }}>
-      <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: 'rgba(212,168,67,0.5)' }} />
-      <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: 'rgba(212,168,67,0.5)' }} />
+      <div style={{ width: dotSize, height: dotSize, borderRadius: '50%', background: 'rgba(212,168,67,0.5)' }} />
+      <div style={{ width: dotSize, height: dotSize, borderRadius: '50%', background: 'rgba(212,168,67,0.5)' }} />
     </div>
   );
 }
@@ -110,6 +126,7 @@ function Colon() {
 ───────────────────────────────────────────────────────────────────────────── */
 export default function CountdownTimer({ targetDate }) {
   const [timeLeft, setTimeLeft] = useState(() => getTimeLeft(targetDate));
+  const isMobile = useIsMobile();
 
   useEffect(() => {
     const tick = () => setTimeLeft(getTimeLeft(targetDate));
@@ -183,18 +200,19 @@ export default function CountdownTimer({ targetDate }) {
       {/* Units row */}
       <div style={{
         display: 'flex',
-        flexWrap: 'wrap',
+        flexWrap: 'nowrap',
         justifyContent: 'center',
         alignItems: 'center',
-        gap: '10px',
+        gap: isMobile ? '6px' : '10px',
+        maxWidth: '100%',
       }}>
-        <UnitBox value={timeLeft.days} label="Days" />
-        <Colon />
-        <UnitBox value={timeLeft.hours} label="Hours" />
-        <Colon />
-        <UnitBox value={timeLeft.minutes} label="Minutes" />
-        <Colon />
-        <UnitBox value={timeLeft.seconds} label="Seconds" />
+        <UnitBox value={timeLeft.days} label="Days" isMobile={isMobile} />
+        <Colon isMobile={isMobile} />
+        <UnitBox value={timeLeft.hours} label="Hours" isMobile={isMobile} />
+        <Colon isMobile={isMobile} />
+        <UnitBox value={timeLeft.minutes} label="Minutes" isMobile={isMobile} />
+        <Colon isMobile={isMobile} />
+        <UnitBox value={timeLeft.seconds} label="Seconds" isMobile={isMobile} />
       </div>
 
       {/* Date badge below */}
